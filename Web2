@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivero Las hojas</title>
+    <style>
+        body {
+            background-color: rgba(60, 78, 59, 0.593);
+            margin: 0%;
+            padding: 0%;
+        }
+
+        header {
+            background-color: rgba(2, 27, 0, 0.593);
+            font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+            color: rgb(124, 216, 101);
+            padding: 0%;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+
+        footer {
+            background-color: rgba(2, 27, 0, 0.593);
+            font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+            color: rgb(120, 227, 78);
+            padding: 20px;
+            border-end-end-radius: 10px;
+            border-end-start-radius: 10px;
+        }
+
+        .cuadro {
+            background-color: rgba(70, 126, 48, 0.745);
+            height: 200px;
+            margin-top: 0%;
+            margin-bottom: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+
+        .cuadro2 {
+            background-color: rgba(70, 126, 48, 0.745);
+            height: 200px;
+            margin-top: 0%;
+            margin-bottom: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+
+        a {
+            align-items: center;
+            background-color: rgb(222, 237, 221);
+            height: 50px;
+            width: 85px;
+            border-radius: 25px;
+            text-decoration: none;
+            color: rgb(152, 242, 104);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <table>
+            <tr>
+                <td class="vivero">
+                    <h3>Vivero las hojas</h3>
+                <td class="inicio">
+                <td>
+                    <h5>Inicio</h5>
+                <td class="catalogo">
+                    <h5>Catalogo</h5>
+                <td class="servicio">
+                    <h5>Servicio</h5>
+                <td class="contactanos">
+                    <a href="#">Contactanos</a>
+                </td>
+                </td>
+                </td>
+                </td>
+                </td>
+            </tr>
+        </table>
+    </header>
+    <style>
+        .vivero {
+            width: 10%;
+        }
+
+        .inicio {
+            width: 70%;
+        }
+
+        .catalogo {
+            width: 5%;
+        }
+
+        .servicio {
+            width: 5%;
+        }
+
+        .contactanos {
+            width: 5%;
+        }
+    </style>
+    <div class="cuadro">
+        <img src="" alt="">
+        <h1
+            style="text-align: center; font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif; color: rgb(255, 255, 255);">
+            Naturaleza viva en tu hogar</h1>
+    </div>
+    
+    <div> 
+        <h2 style="text-align: center;">Nuestras plantas favoritas</h2> 
+        <p
+                style="text-align: center; font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif; color: rgb(0, 138, 0);">
+                Seleccion de las plantas mas buscadas.
+            </p>
+    </div>
+    <body>  
+        <table>
+            <tr>
+                <td></td>
+                <td><img src="" alt=""></td>
+                <td></td>
+            </tr>
+        </table>
+    </body>
+    <div class="cuadro2">
+        <p
+            style="text-align: center; font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif; color: rgb(0, 138, 0);">
+            . . .</p>
+    </div>
+
+    <footer>
+        <p style="text-align: center;">Copyright © 2026 Vivero las hojas. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
